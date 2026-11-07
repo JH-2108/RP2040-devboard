@@ -4428,10 +4428,6 @@
 		(uuid "1758e8d1-5ff0-4e8f-b241-7eb6bc08521d")
 	)
 	(no_connect
-		(at 116.84 125.73)
-		(uuid "181ec1df-7212-43b1-9f02-3378a1310156")
-	)
-	(no_connect
 		(at 226.06 130.81)
 		(uuid "42b4a6e9-654d-4254-b928-eae09e6cb09b")
 	)
@@ -4446,10 +4442,6 @@
 	(no_connect
 		(at 226.06 128.27)
 		(uuid "b096123e-433c-4f63-815d-48bd02f210d3")
-	)
-	(no_connect
-		(at 116.84 128.27)
-		(uuid "ca69d331-a836-49d7-b367-938c2c05a715")
 	)
 	(wire
 		(pts
@@ -4543,6 +4535,16 @@
 	)
 	(wire
 		(pts
+			(xy 181.61 153.67) (xy 182.88 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1a9f7f7e-995d-4c27-9f7a-615b033cac6e")
+	)
+	(wire
+		(pts
 			(xy 78.74 69.85) (xy 87.63 69.85)
 		)
 		(stroke
@@ -4570,16 +4572,6 @@
 			(type default)
 		)
 		(uuid "1cc09856-5bdd-4640-8bd8-1b66e933d86a")
-	)
-	(wire
-		(pts
-			(xy 142.24 138.43) (xy 142.24 144.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1e5c7f01-fe4c-4b0b-89b6-36e7e3485964")
 	)
 	(wire
 		(pts
@@ -4660,6 +4652,16 @@
 			(type default)
 		)
 		(uuid "44747b2c-feab-4ccf-88b1-d0fd389dd1fd")
+	)
+	(wire
+		(pts
+			(xy 110.49 128.27) (xy 116.84 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "448020a8-0c14-418a-9b5a-72608f7e4600")
 	)
 	(wire
 		(pts
@@ -4883,7 +4885,7 @@
 	)
 	(wire
 		(pts
-			(xy 181.61 156.21) (xy 181.61 160.02)
+			(xy 181.61 146.05) (xy 181.61 153.67)
 		)
 		(stroke
 			(width 0)
@@ -5100,6 +5102,16 @@
 			(type default)
 		)
 		(uuid "d294aa50-7a18-4872-9b67-94eccdeae752")
+	)
+	(wire
+		(pts
+			(xy 110.49 125.73) (xy 116.84 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d5f7270d-17b0-4e69-a244-1baff65250d6")
 	)
 	(wire
 		(pts
@@ -5342,7 +5354,7 @@
 		(uuid "1929a021-20b5-4063-a325-0501e960ccf8")
 	)
 	(label "RUN"
-		(at 181.61 160.02 0)
+		(at 181.61 149.86 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5480,6 +5492,16 @@
 			(justify left bottom)
 		)
 		(uuid "354c579b-d253-4bde-859a-6d0b87ab6d6d")
+	)
+	(label "SWDIO"
+		(at 110.49 128.27 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3643e7bf-c5d2-4469-a563-1db27671f565")
 	)
 	(label "QSPI_SD0"
 		(at 198.12 59.69 0)
@@ -5630,6 +5652,16 @@
 			(justify left bottom)
 		)
 		(uuid "4b8c4d4d-1e0c-4318-a260-960d6b8392cd")
+	)
+	(label "+3v3"
+		(at 190.5 153.67 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4d43d07d-515f-44a6-9792-fdcd59bbbbd1")
 	)
 	(label "RUN"
 		(at 78.74 82.55 0)
@@ -5931,16 +5963,6 @@
 		)
 		(uuid "7ec01616-8a5a-4abc-b99c-2c8463afceb6")
 	)
-	(label "GND"
-		(at 142.24 144.78 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "7f1d3e6a-9d4f-4d5f-931a-f2a3f49d1d0b")
-	)
 	(label "QSPI_SD2"
 		(at 198.12 64.77 0)
 		(effects
@@ -6100,6 +6122,16 @@
 			(justify left bottom)
 		)
 		(uuid "9be0c1f1-9a2d-4362-840f-93414280a60f")
+	)
+	(label "SWCLK"
+		(at 110.49 125.73 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9cc81dad-4021-433c-9306-9f9e0ded1aa3")
 	)
 	(label "+1v1"
 		(at 161.29 160.02 0)
@@ -6462,7 +6494,7 @@
 		(uuid "d68f20ca-11a5-4811-98b0-79ec2679118c")
 	)
 	(label "GND"
-		(at 191.77 156.21 0)
+		(at 191.77 146.05 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8207,6 +8239,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 142.24 138.43 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5b15f83a-2f81-451e-8584-c9944caf63cd")
+		(property "Reference" "#PWR05"
+			(at 142.24 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 142.24 143.51 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 142.24 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 142.24 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 142.24 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8343fe1e-f1f3-4a42-9f4d-eccce27c737e")
+		)
+		(instances
+			(project "devboard"
+				(path "/0004e10a-7f53-499f-b1d5-39918907ce99"
+					(reference "#PWR05")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 229.87 113.03 270)
 		(unit 1)
@@ -8963,8 +9073,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
-		(at 186.69 156.21 0)
+		(lib_id "Device:R")
+		(at 186.69 153.67 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8972,10 +9082,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b8f2d74b-55fb-4c96-889f-c218d5f19c3f")
-		(property "Reference" "SW1"
-			(at 186.69 148.59 0)
+		(uuid "b89d2efe-055b-4ef8-b088-2de2833de2ad")
+		(property "Reference" "R7"
+			(at 186.69 157.226 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8984,8 +9093,8 @@
 				)
 			)
 		)
-		(property "Value" "RESET"
-			(at 186.69 151.13 0)
+		(property "Value" "10k"
+			(at 186.69 159.766 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8994,8 +9103,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T_NO_E-Switch_TL3301NxxxxxG"
-			(at 186.69 151.13 0)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 186.69 151.892 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9006,7 +9115,87 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 186.69 151.13 0)
+			(at 186.69 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 186.69 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "084475c3-f174-4264-98d1-a154287de3f1")
+		)
+		(pin "1"
+			(uuid "9b844393-0c77-41bd-962d-5efafec499f4")
+		)
+		(instances
+			(project "devboard"
+				(path "/0004e10a-7f53-499f-b1d5-39918907ce99"
+					(reference "R7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 186.69 146.05 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b8f2d74b-55fb-4c96-889f-c218d5f19c3f")
+		(property "Reference" "SW1"
+			(at 186.69 138.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "RESET"
+			(at 186.69 140.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T_NO_E-Switch_TL3301NxxxxxG"
+			(at 186.69 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 186.69 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9017,7 +9206,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 186.69 156.21 0)
+			(at 186.69 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
